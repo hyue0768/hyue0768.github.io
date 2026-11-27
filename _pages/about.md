@@ -37,7 +37,7 @@ The overarching goal of my research is to make the Internet and intelligent agen
 <span class='anchor' id='publications'></span>
 # 📝 Publications
 <!-- (# represents the corresponding author of each paper.) -->
-1. Felix Linker, **Yue HUANG**, David Basin and Huayi Duan. [Declarative DNS – Resolving Recursive Resolution.](https://arxiv.org/abs/2611.11689) Arxiv Preprint.
+1. Felix Linker, **Yue HUANG**, David Basin and Huayi Duan. [Declarative DNS – Resolving Recursive Resolution.](https://arxiv.org/abs/2611.11689) Arxiv Preprint. Presented at [IETF UFMRG](https://www.youtube.com/watch?v=0IGyCGou1tk&t=117s)
 2. Shuzheng Wang, **Yue HUANG**, Zhuoer Xu, Yuming Huang, and Jing TANG. [TraceLLM: Security Diagnosis Through Traces and Smart Contracts in Ethereum.](https://arxiv.org/abs/2509.03037) The 24th International Conference on Service-Oriented Computing (ICSOC) 2026.
 3. **Yue HUANG**, Shuzheng Wang, and Jing TANG. [Measuring Ethereum's Blob Market: Builders, Rollups, and Benchmarks.](https://arxiv.org/pdf/2411.03892) Proceedings of the 27th International Conference on Web Information Systems Engineering (WISE), 2026.
 4. Shuzheng Wang, **Yue HUANG**, Wenqin Zhang, Yuming Huang, Xuechao Wang, and Jing TANG. [Private Order Flows and Builder Bidding Dynamics: The Road to Monopoly in Ethereum’s Block Building Market.](https://dl.acm.org/doi/pdf/10.1145/3696410.3714754) Proceedings of the ACM Web Conference (WWW), pages 2144–2157, 2025.
