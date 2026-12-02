@@ -144,7 +144,7 @@ The overarching goal of my research is to make the Internet and intelligent agen
 
 <span class='anchor' id='services'></span>
 # 📜 Services
-- Artifact Evaluation Committee for USENIX Security (USENIX SEC): 2027,
+- Artifact Evaluation Committee (AEC) for USENIX Security (USENIX SEC): 2027,
 - Sub-reviewer for USENIX Security (USENIX SEC): 2027,
 - Program Committee (PC): WISE 2026; DASFAA 2027; ACM WWW 2024, 2025, 2027
 - Student Volunteer for VLDB 2024,
