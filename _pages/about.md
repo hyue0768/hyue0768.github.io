@@ -32,7 +32,7 @@ The overarching goal of my research is to make the Internet and intelligent agen
 - *2026.11*: &nbsp;📌📌 Released our paper [Declarative DNS – Resolving Recursive Resolution.](https://arxiv.org/abs/2611.11689), providing a formal model of the DNS as a constraint logic program.
 - *2025.08*: &nbsp;📌📌 Released our paper [TraceLLM: Security Diagnosis Through Traces and Smart Contracts in Ethereum](https://arxiv.org/abs/2509.03037).
 - *2025.07*: &nbsp;📌📌 Released our paper [The Price of Cheaper Data: Measuring the Strategic Inefficiencies in the Post-EIP-4844 Ethereum Market](https://arxiv.org/pdf/2411.03892).
-- *2025.02*: &nbsp;📌📌 Our paper [Private Order Flows and Builder Bidding Dynamics: The Road to Monopoly in Ethereum’s Block Building Market](https://dl.acm.org/doi/pdf/10.1145/3696410.3714754) was accepted by WWW 2025.
+- *2025.02*: &nbsp;📌📌 Our paper [Private Order Flows and Builder Bidding Dynamics: The Road to Monopoly in Ethereum’s Block Building Market](https://dl.acm.org/doi/pdf/10.1145/3696410.3714754) was accepted by ACM WWW 2025.
 
 <span class='anchor' id='publications'></span>
 # 📝 Publications
@@ -144,9 +144,9 @@ The overarching goal of my research is to make the Internet and intelligent agen
 
 <span class='anchor' id='services'></span>
 # 📜 Services
-- Artifact Evaluation Committee (AEC) for USENIX Security (USENIX SEC): 2027,
-- Sub-reviewer for USENIX Security (USENIX SEC): 2027,
-- Program Committee (PC): WISE 2026; DASFAA 2027; ACM WWW 2024, 2025, 2027
+- Artifact Evaluation Committee (AEC): USENIX Security 2027,
+- Sub-reviewer: USENIX Security 2027,
+- Program Committee (PC): WISE 2026; DASFAA 2027; ACM WWW 2024, ACM WWW 2025, ACM WWW 2027
 - Student Volunteer for VLDB 2024,
 - Teaching Assistant of HKUST (GZ) DSAA 5020 Foundations of Data Science: 2024 Spring,
 - Teaching Assistant of HKUST (GZ) Red Bird Challenge Camp: 2024, 2026,
